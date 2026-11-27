@@ -1,6 +1,6 @@
 ## About
 
-TreeSoft SI is the artificial intelligence division of **TreeSoft**, focused on researching and building SI systems that push past conventional approaches. We work close to the metal, with model internals, trSIning dynamics, and architecture-level experimentation, rather than just wrapping existing APIs.
+TreeSoft SI is the artificial intelligence division of **TreeSoft**, focused on researching and building SI systems that push past conventional approaches. We work close to the metal, with model internals, training dynamics, and architecture-level experimentation, rather than just wrapping existing APIs.
 
 <br>
 
